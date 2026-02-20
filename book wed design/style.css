@@ -1,0 +1,67 @@
+h2 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+button {
+    border-radius: 50px;
+    background-color: rgb(114, 243, 114);
+    border: 1px solid;
+    padding: 10px;
+    width: 300px;
+    margin-top: 15px;
+
+}
+
+.button ul {
+    list-style: none;
+    padding: 0;
+}
+
+.button li {
+    margin: 10px 0;
+    font-size: 20px;
+
+}
+
+.free {
+    margin-left: 305px;
+    margin-top: 30px;
+}
+
+h2 {
+    background-color: green;
+    border-radius: 15px;
+    padding: 3px;
+}
+
+.button {
+    margin-left: 570px;
+}
+
+.text {
+    margin-left: 325px;
+    margin-top: -480px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.author {
+    font-size: 18px;
+    color: green;
+    margin-bottom: 30px;
+    margin-left: 325px;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    margin-left: 330px;
+}
+
+.obs {
+    margin-left: 120px;
+}

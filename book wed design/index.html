@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>This friendly guide is the perfect place to start</h2>
+    <div class="obs">
+        <div class="img">
+            <img src="bookphoto.jpg" alt="book" width="300px" height="400px">
+        </div>
+        <button id="btn">DOWNLOAD FULL BOOK(215MB)</button>
+        <div class="text">
+            <h1>Learning web design</h1>
+        </div>
+        <div class="author">Author Jennifer Niederst Robbins</div>
+        <div class="description">
+            Do you want to build web pages, but have no previous experience?
+            This friendly guide is the perfect place to start. <br> You’ll begin at square one, learning how the Web and
+            web pages work, and then steadily build from there.
+            By the <br> end of the book, you’ll have the skills to create a simple site with multi-column pages that
+            adapt for mobile devices. <br>
+            Learn how to use the latest techniques, best practices, and current web standards―including HTML5 and CSS3.
+            <br>
+            Each chapter provides exercises to help you to learn various techniques, and short quizzes to make sure you
+            understand <br> key concepts.
+        </div>
+        <div class="free">
+            <ul>
+                <li>Free shipping</li>
+                <li> Instant PDF download</li>
+                <li> ⁠Available without registration</li>
+                <li> ⁠Verified edition</li>
+                <li> ⁠Step-by-step explanation</li>
+                <li> ⁠With practical examples</li>
+                <li> ⁠Format for easy reading on phone and computer</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        const btn = document.getElementById("btn");
+
+        btn.addEventListener("click", function () {
+            window.print();
+        });
+    </script>
+
+
+
+
+
+</body>
+
+</html>
